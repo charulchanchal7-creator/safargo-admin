@@ -235,7 +235,7 @@ export function OwnerVault({
               <input
                 type="email"
                 className="input"
-                placeholder="owner@goturant.com"
+                placeholder="owner@goturant.dpdns.org"
                 value={settingsForm.owner_email || ''}
                 onChange={(e) => updateField('owner_email', e.target.value)}
               />
@@ -340,7 +340,7 @@ export function OwnerVault({
               <label style={{ fontSize: 12, fontWeight: 700 }}>Official Website Booking URL</label>
               <input
                 className="input"
-                value={settingsForm.web_booking_url || 'https://goturant.com'}
+                value={settingsForm.web_booking_url || 'https://goturant.dpdns.org'}
                 onChange={(e) => updateField('web_booking_url', e.target.value)}
               />
             </div>

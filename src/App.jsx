@@ -622,7 +622,7 @@ export default function App() {
             type="email"
             required
             className="input"
-            placeholder="admin@goturant.com"
+            placeholder="admin@goturant.dpdns.org"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
           />
